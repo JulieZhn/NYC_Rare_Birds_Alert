@@ -1,6 +1,8 @@
 name,location,link_url
+Ross's Goose,"Monty Bay, Clinton, New York, United States",/species/rosgoo/US-NY
 Greater White-fronted Goose,"Crab Meadow Beach, Suffolk, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose,"Crab Meadow Beach, Suffolk, New York, United States",/species/gwfgoo/US-NY
+Greater White-fronted Goose,"Crab Meadow Golf Course, Suffolk, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/gwfgoo/US-NY
@@ -11,7 +13,6 @@ Greater White-fronted Goose,"Northport Fishing and Boat Ramp, Suffolk, New York,
 Greater White-fronted Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose (Greenland),"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/gwfgoo/US-NY
-Greater White-fronted Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/gwfgoo/US-NY
 Greater White-fronted Goose,"Northport Soccer Park, Suffolk, New York, United States",/species/gwfgoo/US-NY
 Tundra Bean-Goose,"11768, Northport US-NY (40.9233,-73.3470), Suffolk, New York, United States",/species/tunbeg1/US-NY
 Tundra Bean-Goose,"Crab Meadow Beach, Suffolk, New York, United States",/species/tunbeg1/US-NY
@@ -23,14 +24,13 @@ Tundra Bean-Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United St
 Tundra Bean-Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/tunbeg1/US-NY
 Tundra Bean-Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/tunbeg1/US-NY
 Tundra Bean-Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/tunbeg1/US-NY
+Tundra Bean-Goose,"Northport Fishing and Boat Ramp, Suffolk, New York, United States",/species/tunbeg1/US-NY
 Tundra Bean-Goose,"Northport Soccer Park, Suffolk, New York, United States",/species/tunbeg1/US-NY
 Tundra Bean-Goose,"Northport soccer park, Suffolk, New York, United States",/species/tunbeg1/US-NY
 Tundra Bean-Goose,"Soccer Park Eatons Neck Rd Northport, NY 11768, Suffolk, New York, United States",/species/tunbeg1/US-NY
-Brant (Black),"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/brant/US-NY
-Brant (Black),"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/brant/US-NY
-Brant,"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
 Brant (Pale-bellied),"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
 Brant,"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
+Brant (Pale-bellied),"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
 Brant,"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
 Brant,"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
 Brant,"Van Buren Park, Onondaga, New York, United States",/species/brant/US-NY
@@ -53,6 +53,7 @@ Cackling Goose (Richardson's),"Beaver Lake (Nassau Co.), Nassau, New York, Unite
 Cackling Goose,"Beaver Lake Nature Center--Bog Trail, Onondaga, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/cacgoo1/US-NY
+Cackling Goose,"Clove Lakes Park--Northern Woodlands, Richmond, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose (Richardson's),"Cobleskill Reservoir, Schoharie, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose,"Collins Lake, Scotia, Schenectady, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose,"Flushing Meadows Corona Park--Meridian Rd. Circle (Museum, Unisphere etc.), Queens, New York, United States",/species/cacgoo1/US-NY
@@ -61,6 +62,7 @@ Cackling Goose,"Lake Neatahwanta, Oswego, New York, United States",/species/cacg
 Cackling Goose,"Oneida Lake--Lakeshore, Oneida, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose (Richardson's),"Pillar Point: South Shore Road_1, Jefferson, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose,"Quinlan Park, Schenectady, New York, United States",/species/cacgoo1/US-NY
+Cackling Goose,"Rockefeller SP Preserve, Westchester, New York, United States",/species/cacgoo1/US-NY
 Cackling Goose,"Shorts Pond, Suffolk, New York, United States",/species/cacgoo1/US-NY
 Trumpeter Swan,"Martins Pond, Washington, New York, United States",/species/truswa/US-NY
 Tundra Swan,"Ausable Marsh WMA--Ausable Point Rd., Clinton, New York, United States",/species/tunswa/US-NY
@@ -77,10 +79,10 @@ Blue-winged Teal,"Patchogue Lake, Suffolk, New York, United States",/species/buw
 Northern Shoveler,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/norsho/US-NY
 Northern Shoveler,"Lake Neatahwanta, Oswego, New York, United States",/species/norsho/US-NY
 Northern Shoveler,"Lake Neatahwanta, Oswego, New York, United States",/species/norsho/US-NY
-Northern Shoveler,"Lake Neatahwanta, Oswego, New York, United States",/species/norsho/US-NY
 Northern Shoveler,"Recreation Park, Fulton US-NY 43.31290, -76.42604, Oswego, New York, United States",/species/norsho/US-NY
 Northern Shoveler,"Recreation Park, Fulton US-NY 43.31344, -76.42586, Oswego, New York, United States",/species/norsho/US-NY
 Northern Shoveler,"Recreation Park, Fulton US-NY 43.31344, -76.42586, Oswego, New York, United States",/species/norsho/US-NY
+Eurasian Wigeon,"Bush Terminal Piers Park, Kings, New York, United States",/species/eurwig/US-NY
 Eurasian Wigeon,"Bush Terminal Piers Park, Kings, New York, United States",/species/eurwig/US-NY
 Eurasian Wigeon,"Bush Terminal Piers Park, Kings, New York, United States",/species/eurwig/US-NY
 Eurasian Wigeon,"Bush Terminal Piers Park, Kings, New York, United States",/species/eurwig/US-NY
@@ -97,14 +99,13 @@ Eurasian Wigeon,"Marion Lake, East Marion, Suffolk, New York, United States",/sp
 American Wigeon,"Beaver Lake Nature Center--Bog Trail, Onondaga, New York, United States",/species/amewig/US-NY
 American Wigeon,"Beaver Lake Nature Center--Overlook Observation Deck, Onondaga, New York, United States",/species/amewig/US-NY
 American Wigeon,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/amewig/US-NY
-American Wigeon,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/amewig/US-NY
-American Wigeon,"Ox Creek--CR 14 (Oswego Co.), Oswego, New York, United States",/species/amewig/US-NY
 Northern Pintail,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/norpin/US-NY
 Northern Pintail,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/norpin/US-NY
 Northern Pintail,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/norpin/US-NY
 Northern Pintail,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/norpin/US-NY
 Northern Pintail,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/norpin/US-NY
 Northern Pintail,"Rogers Environmental Center, Chenango, New York, United States",/species/norpin/US-NY
+Green-winged Teal,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/gnwtea/US-NY
 Green-winged Teal,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/gnwtea/US-NY
 Green-winged Teal,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/gnwtea/US-NY
 Green-winged Teal,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/gnwtea/US-NY
@@ -116,10 +117,11 @@ Canvasback,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United Sta
 Canvasback,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/canvas/US-NY
 Canvasback,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/canvas/US-NY
 Canvasback,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/canvas/US-NY
+Common Eider (Northern),"Robert Moses SP, Suffolk, New York, United States",/species/comeid/US-NY
+Common Eider (Northern),"Robert Moses SP, Suffolk, New York, United States",/species/comeid/US-NY
 Harlequin Duck,"Ditch Plains Beach, Suffolk, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Ditch Plains Beach, Suffolk, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Ditch Plains Beach, Suffolk, New York, United States",/species/harduc/US-NY
-Harlequin Duck,"Glen Island Park, Westchester, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Montauk Point SP, Suffolk, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Montauk Point SP, Suffolk, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Montauk Point SP--Seal Haulout, Suffolk, New York, United States",/species/harduc/US-NY
@@ -128,20 +130,22 @@ Harlequin Duck,"Montauk Point SP--Seal Haulout, Suffolk, New York, United States
 Harlequin Duck,"Montauk Point SP--Seal Haulout, Suffolk, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Montauk Point SP--Seal Haulout, Suffolk, New York, United States",/species/harduc/US-NY
 Harlequin Duck,"Montauk Point State Park, Montauk US-NY 41.07338, -71.85894, Suffolk, New York, United States",/species/harduc/US-NY
-Harlequin Duck,"Shinnecock Inlet, west, Suffolk, New York, United States",/species/harduc/US-NY
+Surf Scoter,"Allegheny River Valley Trail, St. Bonaventure Campus, Cattaraugus, New York, United States",/species/sursco/US-NY
+Surf Scoter,"Ceasar's Bay Bazaar, Kings, New York, United States",/species/sursco/US-NY
+Surf Scoter,"Floyd Bennett Field, Kings, New York, United States",/species/sursco/US-NY
 Surf Scoter,"Floyd Bennett Field, Kings, New York, United States",/species/sursco/US-NY
 White-winged Scoter,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/whwsco2/US-NY
 White-winged Scoter,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/whwsco2/US-NY
 White-winged Scoter,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/whwsco2/US-NY
 White-winged Scoter,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/whwsco2/US-NY
-White-winged Scoter,"Coney Island Pier, Kings, New York, United States",/species/whwsco2/US-NY
+White-winged Scoter,"Plumb Beach, Kings, New York, United States",/species/whwsco2/US-NY
 White-winged Scoter,"Plumb Beach, Kings, New York, United States",/species/whwsco2/US-NY
 White-winged Scoter,"Plumb Beach--West, Kings, New York, United States",/species/whwsco2/US-NY
 White-winged Scoter,"Plumb Beach--West, Kings, New York, United States",/species/whwsco2/US-NY
+Black Scoter,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Ceasar's Bay Bazaar, Kings, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Ceasar's Bay Bazaar, Kings, New York, United States",/species/blksco2/US-NY
-Black Scoter,"Onondaga Lake Park--Marshy Spits Area, Onondaga, New York, United States",/species/blksco2/US-NY
-Black Scoter,"Onondaga Lake Park--Marshy Spits Area, Onondaga, New York, United States",/species/blksco2/US-NY
+Black Scoter,"Ceasar's Bay Bazaar, Kings, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2/US-NY
@@ -150,6 +154,7 @@ Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2
 Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2/US-NY
 Black Scoter,"Piermont Pier, Rockland, New York, United States",/species/blksco2/US-NY
+Black Scoter,"Plumb Beach, Kings, New York, United States",/species/blksco2/US-NY
 Black Scoter,"State Fair Blvd, Syracuse US-NY 43.07207, -76.20804, Onondaga, New York, United States",/species/blksco2/US-NY
 Long-tailed Duck,"Castle Village, Washington Heights, New York, New York, United States",/species/lotduc/US-NY
 Long-tailed Duck,"Castle Village, Washington Heights, New York, New York, United States",/species/lotduc/US-NY
@@ -158,19 +163,19 @@ Long-tailed Duck,"Piermont Pier, Rockland, New York, United States",/species/lot
 Barrow's Goldeneye,"Brown's Beach--Saratoga Lake, Saratoga, New York, United States",/species/bargol/US-NY
 Barrow's Goldeneye,"Brown's Beach--Saratoga Lake, Saratoga, New York, United States",/species/bargol/US-NY
 Barrow's Goldeneye,"Callahans Beach Park, Suffolk, New York, United States",/species/bargol/US-NY
-Barrow's Goldeneye,"Callahans Beach Park, Suffolk, New York, United States",/species/bargol/US-NY
-Barrow's Goldeneye,"Callahans Beach Park, Suffolk, New York, United States",/species/bargol/US-NY
+Barrow's Goldeneye,"Great Pond, Suffolk, New York, United States",/species/bargol/US-NY
 Barrow's Goldeneye,"Saratoga Lake, Brown's Beach, Saratoga, New York, United States",/species/bargol/US-NY
 Barrow's Goldeneye,"Saratoga Lake, Brown's Beach, Saratoga, New York, United States",/species/bargol/US-NY
 Barrow's Goldeneye,"Saratoga Lake, Brown's Beach, Saratoga, New York, United States",/species/bargol/US-NY
 Common x Barrow's Goldeneye (hybrid),"Cannonsville Reservoir, below dam, Delaware, New York, United States",/species/cxbgol1/US-NY
 Common Merganser,"Marine Park Salt Marsh Nature Trail, Kings, New York, United States",/species/commer/US-NY
+Red-breasted Merganser,"5th Avenue Wetlands, Hackensack River, Rockland, New York, United States",/species/rebmer/US-NY
 Red-breasted Merganser,"Montezuma NWR--Van Dyne Spoor Rd., Wayne, New York, United States",/species/rebmer/US-NY
 Wild Turkey,"The Battery, Manhattan, New York, New York, United States",/species/wiltur/US-NY
 Wild Turkey,"The Battery, Manhattan, New York, New York, United States",/species/wiltur/US-NY
 Wild Turkey,"The Battery, Manhattan, New York, New York, United States",/species/wiltur/US-NY
 Wild Turkey,"The Battery, Manhattan, New York, New York, United States",/species/wiltur/US-NY
-Ruby-throated Hummingbird,"Home, Kings, New York, United States",/species/rthhum/US-NY
+Wild Turkey,"The Battery, Manhattan, New York, New York, United States",/species/wiltur/US-NY
 Ruby-throated Hummingbird,"Home, Kings, New York, United States",/species/rthhum/US-NY
 Rufous Hummingbird,"Corlears Hook Park, New York, New York, United States",/species/rufhum/US-NY
 Rufous Hummingbird,"Corlears Hook Park, New York, New York, United States",/species/rufhum/US-NY
@@ -201,16 +206,16 @@ Virginia Rail,"Wampus Pond Park, Westchester, New York, United States",/species/
 Common Gallinule,"Great Pond, Suffolk, New York, United States",/species/comgal1/US-NY
 Sandhill Crane,"13132, Pennellville US-NY (43.2751,-76.2782), Oswego, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"13132, Pennellville US-NY (43.2751,-76.2782), Oswego, New York, United States",/species/sancra/US-NY
+Sandhill Crane,"1–99 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",/species/sancra/US-NY
+Sandhill Crane,"1–99 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",/species/sancra/US-NY
+Sandhill Crane,"1–99 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"27 CR-54, Phoenix US-NY 43.26831, -76.29784, Oswego, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"27 CR-54, Phoenix US-NY 43.26831, -76.29784, Oswego, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"31 Adams Ln, Paradox US-NY 43.88849, -73.66128, Essex, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"3400 Marshall Rd, Medina US-NY 43.24910, -78.42044, Orleans, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"52–98 CR-54, Pennellville US-NY 43.27005, -76.29325, Oswego, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"929–985 NY-264, Phoenix US-NY 43.29940, -76.29490, Oswego, New York, United States",/species/sancra/US-NY
-Sandhill Crane,"929–985 NY-264, Phoenix US-NY 43.29940, -76.29490, Oswego, New York, United States",/species/sancra/US-NY
-Sandhill Crane,"929–985 NY-264, Phoenix US-NY 43.29940, -76.29490, Oswego, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"Burns Rd., btwn CR 22 and Hemlock Ridge Rd., Orleans, New York, United States",/species/sancra/US-NY
-Sandhill Crane (Greater),"Sherburne 4 Corners ag fields & pond, Chenango, New York, United States",/species/sancra/US-NY
 Sandhill Crane (Greater),"Sherburne 4 Corners ag fields & pond, Chenango, New York, United States",/species/sancra/US-NY
 Sandhill Crane (Greater),"Sherburne 4 Corners ag fields & pond, Chenango, New York, United States",/species/sancra/US-NY
 Sandhill Crane,"Short Road, SKN, Onondaga, New York, United States",/species/sancra/US-NY
@@ -224,6 +229,8 @@ American Oystercatcher,"Page Ave. Beach, Richmond, New York, United States",/spe
 American Oystercatcher,"Plumb Beach, Kings, New York, United States",/species/ameoys/US-NY
 American Oystercatcher,"Plumb Beach, Kings, New York, United States",/species/ameoys/US-NY
 American Oystercatcher,"Ponquogue Bridge, Suffolk, New York, United States",/species/ameoys/US-NY
+American Oystercatcher,"Robert Moses SP--Democrat Point, Suffolk, New York, United States",/species/ameoys/US-NY
+American Oystercatcher,"Robert Moses SP--Democrat Point, Suffolk, New York, United States",/species/ameoys/US-NY
 American Oystercatcher,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/ameoys/US-NY
 American Oystercatcher,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/ameoys/US-NY
 Killdeer,"Emerald Springs Apartments, Steuben, New York, United States",/species/killde/US-NY
@@ -244,6 +251,7 @@ American Woodcock,"Croton Point Park, Westchester, New York, United States",/spe
 American Woodcock,"Hilltop Hanover Farm and Environmental Center, Westchester, New York, United States",/species/amewoo/US-NY
 American Woodcock,"IBM Headquarters & Campus, Armonk (restricted access), Westchester, New York, United States",/species/amewoo/US-NY
 American Woodcock,"IBM Headquarters & Campus, Armonk (restricted access), Westchester, New York, United States",/species/amewoo/US-NY
+American Woodcock,"Monty Bay, Clinton, New York, United States",/species/amewoo/US-NY
 American Woodcock,"New Orchard Rd, Armonk US-NY (41.1031,-73.7262), Westchester, New York, United States",/species/amewoo/US-NY
 Wilson's Snipe,"929–985 NY-264, Phoenix US-NY 43.29940, -76.29490, Oswego, New York, United States",/species/wilsni1/US-NY
 Wilson's Snipe,"929–985 NY-264, Phoenix US-NY 43.29940, -76.29490, Oswego, New York, United States",/species/wilsni1/US-NY
@@ -261,7 +269,6 @@ Prairie Willet,"Plumb Beach, Kings, New York, United States",/species/willet3/US
 Prairie Willet,"Plumb Beach, Kings, New York, United States",/species/willet3/US-NY
 Prairie Willet,"Plumb Beach, Kings, New York, United States",/species/willet3/US-NY
 Prairie Willet,"Plumb Beach, Kings, New York, United States",/species/willet3/US-NY
-Prairie Willet,"Plumb Beach--West, Kings, New York, United States",/species/willet3/US-NY
 Purple Sandpiper,"Braddock Bay--East Spit, Monroe, New York, United States",/species/pursan/US-NY
 Purple Sandpiper,"Onondaga Lake Park, Syracuse US-NY 43.07302, -76.20473, Onondaga, New York, United States",/species/pursan/US-NY
 Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New York, United States",/species/pursan/US-NY
@@ -272,20 +279,22 @@ Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New
 Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New York, United States",/species/pursan/US-NY
 Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New York, United States",/species/pursan/US-NY
 Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New York, United States",/species/pursan/US-NY
+Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New York, United States",/species/pursan/US-NY
+Purple Sandpiper,"Onondaga Lake--Visitor's Center and Boat Launch, Onondaga, New York, United States",/species/pursan/US-NY
 Purple Sandpiper,"Onongaga Lake, Onondaga, New York, United States",/species/pursan/US-NY
 Purple Sandpiper,"Tier Street, City Island, Bronx, New York, United States",/species/pursan/US-NY
+Dovekie,"81 Western Concourse, Amityville US-NY (40.6577,-73.4004), Suffolk, New York, United States",/species/doveki/US-NY
 Dovekie,"Hither Hills SP--Walking Dunes, Suffolk, New York, United States",/species/doveki/US-NY
 Little Gull,"Sodus Bay, Leroy Island Rd., Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Leroy Island Rd., Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Leroy Island Rd., Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Leroy Island Rd., Wayne, New York, United States",/species/litgul/US-NY
-Little Gull,"Sodus Bay, Leroy Island Rd., Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",/species/litgul/US-NY
 Little Gull,"Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",/species/litgul/US-NY
-Little Gull,"Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",/species/litgul/US-NY
+Black-legged Kittiwake,"Lake Montauk Inlet, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Lake Montauk Inlet, west side, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
@@ -294,10 +303,11 @@ Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/specie
 Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
-Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
-Black-legged Kittiwake,"Montauk Point, Suffolk, New York, United States",/species/bklkit/US-NY
+Black-legged Kittiwake,"Robert Moses SP, Suffolk, New York, United States",/species/bklkit/US-NY
+Black-legged Kittiwake,"Robert Moses SP, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Shagwong Point, Suffolk, New York, United States",/species/bklkit/US-NY
 Black-legged Kittiwake,"Shagwong Point, Suffolk, New York, United States",/species/bklkit/US-NY
+Bonaparte's Gull,"Country Side Gravel (Lake Flavia), Cattaraugus, New York, United States",/species/bongul/US-NY
 Bonaparte's Gull,"Randalls Island, New York, New York, United States",/species/bongul/US-NY
 Bonaparte's Gull,"Randalls Island, New York, New York, United States",/species/bongul/US-NY
 Bonaparte's Gull,"Randalls Island, New York, New York, United States",/species/bongul/US-NY
@@ -316,19 +326,20 @@ Black-headed Gull,"Randalls Island, New York, New York, United States",/species/
 Black-headed Gull,"Randalls Island--NE fields and shoreline, New York, New York, United States",/species/bkhgul/US-NY
 Black-headed Gull,"Randalls Island--NE fields and shoreline, New York, New York, United States",/species/bkhgul/US-NY
 Black-headed Gull,"Randalls Island--NE fields and shoreline, New York, New York, United States",/species/bkhgul/US-NY
-Laughing Gull,"Beach 43rd Street, Unnamed Park, Queens, New York, United States",/species/laugul/US-NY
-Laughing Gull,"Beach 43rd Street, Unnamed Park, Queens, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Beach Channel Drive, Gravel Lot, Queens, New York, United States",/species/laugul/US-NY
-Laughing Gull,"Broad Channel, south of JBWR HQ, Queens, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Beach Channel Drive, Gravel Lot, Queens, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Charles Memorial Park, Queens, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Charles Memorial Park, Queens, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Floyd Bennett Field, Kings, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Prospect Park, Kings, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Prospect Park, Kings, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Prospect Park--Prospect Lake, Kings, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Rockaway Beach--Beach 59th St. Jetty, Queens, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Rockaway Beach--Beach 59th St. Jetty, Queens, New York, United States",/species/laugul/US-NY
 Laughing Gull,"Rockaway Beach--Edgemere (Beach 32nd-56th St.), Queens, New York, United States",/species/laugul/US-NY
-Laughing Gull,"Rockaway Community Park, Queens, New York, United States",/species/laugul/US-NY
-Laughing Gull,"West Street Waterfront, Brooklyn, Kings, New York, United States",/species/laugul/US-NY
-Laughing Gull,"West Street Waterfront, Brooklyn, Kings, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Rockaway Beach--Far Rockaway (E of Beach 32nd St.), Queens, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Salt Marsh Nature Center at Marine Park, Kings, New York, United States",/species/laugul/US-NY
+Laughing Gull,"Salt Marsh Nature Center at Marine Park, Kings, New York, United States",/species/laugul/US-NY
 Short-billed Gull,"Clarkstown Landfill, Rockland, New York, United States",/species/mewgul2/US-NY
 Short-billed Gull,"Clarkstown Landfill, Rockland, New York, United States",/species/mewgul2/US-NY
 Short-billed Gull,"Clarkstown Landfill, Rockland, New York, United States",/species/mewgul2/US-NY
@@ -343,9 +354,8 @@ Short-billed Gull,"Randalls Island--NE fields and shoreline, New York, New York,
 Short-billed Gull,"Randalls Island--NE fields and shoreline, New York, New York, United States",/species/mewgul2/US-NY
 Lesser Black-backed Gull,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Ceasar's Bay Bazaar, Kings, New York, United States",/species/lbbgul/US-NY
-Lesser Black-backed Gull,"Ceasar's Bay Bazaar, Kings, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/lbbgul/US-NY
-Lesser Black-backed Gull,"Cumberland Bay - McDonald's, Clinton, New York, United States",/species/lbbgul/US-NY
+Lesser Black-backed Gull,"Floyd Bennett Field, Kings, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Floyd Bennett Field, Kings, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Floyd Bennett Field, Kings, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Floyd Bennett Field, Kings, New York, United States",/species/lbbgul/US-NY
@@ -353,10 +363,13 @@ Lesser Black-backed Gull,"Floyd Bennett Field, Kings, New York, United States",/
 Lesser Black-backed Gull,"Fulton Locks, Oswego, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Ontario Beach and Charlotte Pier, Monroe, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Sheepshead Bay, Kings, New York, United States",/species/lbbgul/US-NY
+Lesser Black-backed Gull,"Sheepshead Bay, Kings, New York, United States",/species/lbbgul/US-NY
 Lesser Black-backed Gull,"Veterans Memorial Pier, Kings, New York, United States",/species/lbbgul/US-NY
 American Herring x Lesser Black-backed Gull (hybrid),"Niagara Falls SP--Goat Island, Niagara, New York, United States",/species/x01134/US-NY
 Iceland Gull (Kumlien's),"475 41st Apt, Kings, New York, United States",/species/y00478/US-NY
+Iceland Gull (Kumlien's),"Ceasar's Bay Bazaar, Kings, New York, United States",/species/y00478/US-NY
 Iceland Gull (Thayer's),"Niagara Falls SP--Goat Island, Niagara, New York, United States",/species/y00478/US-NY
+Iceland Gull (Kumlien's),"Old Field Point and Lighthouse, Suffolk, New York, United States",/species/y00478/US-NY
 Iceland Gull (Kumlien's),"Old Field Point and Lighthouse, Suffolk, New York, United States",/species/y00478/US-NY
 Iceland Gull (Kumlien's),"Old Field Point and Lighthouse, Suffolk, New York, United States",/species/y00478/US-NY
 Iceland Gull (Thayer's),"Prospect Park, Kings, New York, United States",/species/y00478/US-NY
@@ -370,8 +383,6 @@ Iceland Gull (Thayer's),"Prospect Park--Prospect Lake, Kings, New York, United S
 Iceland Gull,"Randalls Island--NE fields and shoreline, New York, New York, United States",/species/y00478/US-NY
 Iceland Gull,"Randalls Island--NE fields and shoreline, New York, New York, United States",/species/y00478/US-NY
 Iceland Gull (Thayer's/Kumlien's),"Stevenson Rd. Game Farm and Compost, Tompkins, New York, United States",/species/y00478/US-NY
-Iceland Gull (Thayer's/Kumlien's),"Stevenson Rd. Game Farm and Compost, Tompkins, New York, United States",/species/y00478/US-NY
-Iceland Gull (Thayer's/Kumlien's),"Stevenson Rd. Game Farm and Compost, Tompkins, New York, United States",/species/y00478/US-NY
 Iceland Gull (Thayer's/Kumlien's),"Stewart Park, Tompkins, New York, United States",/species/y00478/US-NY
 Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/blkski/US-NY
 Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/blkski/US-NY
@@ -382,7 +393,8 @@ Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/
 Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/blkski/US-NY
 Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/blkski/US-NY
 Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/blkski/US-NY
-Forster's Tern,"Sammy's Beach, Suffolk, New York, United States",/species/forter/US-NY
+Black Skimmer,"Coney Island Beach & Boardwalk, Kings, New York, United States",/species/blkski/US-NY
+Red-necked Grebe,"Culloden Point, Suffolk, New York, United States",/species/rengre/US-NY
 Red-necked Grebe,"Montauk Point, Suffolk, New York, United States",/species/rengre/US-NY
 Red-necked Grebe,"Montauk Point, Suffolk, New York, United States",/species/rengre/US-NY
 Red-necked Grebe,"Montauk Point, Suffolk, New York, United States",/species/rengre/US-NY
@@ -396,7 +408,6 @@ Red-necked Grebe,"Montauk Point SP--Seal Haulout, Suffolk, New York, United Stat
 Red-necked Grebe,"Tier Street, City Island, Bronx, New York, United States",/species/rengre/US-NY
 Red-necked Grebe,"Tier Street, City Island, Bronx, New York, United States",/species/rengre/US-NY
 Red-necked Grebe,"Tier Street, City Island, Bronx, New York, United States",/species/rengre/US-NY
-Eared Grebe,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/eargre/US-NY
 Eared Grebe,"Saratoga Lake, Brown's Beach, Saratoga, New York, United States",/species/eargre/US-NY
 Eared Grebe,"Saratoga Lake, east shore (9P), Saratoga, New York, United States",/species/eargre/US-NY
 Eared Grebe,"Saratoga Lake, east shore (9P), Saratoga, New York, United States",/species/eargre/US-NY
@@ -417,13 +428,12 @@ Western Grebe,"Ontario Beach and Charlotte Pier, Monroe, New York, United States
 Western Grebe,"Ontario Beach and Charlotte Pier, Monroe, New York, United States",/species/wesgre/US-NY
 Western Grebe,"Ontario Beach and Charlotte Pier, Monroe, New York, United States",/species/wesgre/US-NY
 Western Grebe,"Ontario Beach and Charlotte Pier, Monroe, New York, United States",/species/wesgre/US-NY
+Western Grebe,"Ontario Beach and Charlotte Pier, Monroe, New York, United States",/species/wesgre/US-NY
 Western Grebe,"Summerville Pier, Monroe, New York, United States",/species/wesgre/US-NY
 Western Grebe,"Summerville Pier, Monroe, New York, United States",/species/wesgre/US-NY
 Western Grebe,"Summerville Pier, Monroe, New York, United States",/species/wesgre/US-NY
 Western Grebe,"Summerville Pier, Monroe, New York, United States",/species/wesgre/US-NY
-Red-throated Loon,"Canandaigua Lake, City Pier, Ontario, New York, United States",/species/retloo/US-NY
-Red-throated Loon,"Canandaigua Lake, City Pier, Ontario, New York, United States",/species/retloo/US-NY
-Red-throated Loon,"Holiday Harbour, Canandaigua, New York, US (42.875, -77.28), Ontario, New York, United States",/species/retloo/US-NY
+Pacific Loon,"Montauk Point, Suffolk, New York, United States",/species/pacloo/US-NY
 Pacific Loon,"Montauk Point, Suffolk, New York, United States",/species/pacloo/US-NY
 Pacific Loon,"Montauk Point, Suffolk, New York, United States",/species/pacloo/US-NY
 Pacific Loon,"Montauk Point, Suffolk, New York, United States",/species/pacloo/US-NY
@@ -446,8 +456,6 @@ Snowy Egret,"Ketcham's Creek Freshwater Wetland, Suffolk, New York, United State
 Snowy Egret,"Oceanside Marine Nature Study Area, Nassau, New York, United States",/species/snoegr/US-NY
 Snowy Egret,"Scallop Pond Preserve, Suffolk, New York, United States",/species/snoegr/US-NY
 Snowy Egret,"Scallop Pond Preserve, Suffolk, New York, United States",/species/snoegr/US-NY
-Snowy Egret,"Seamans Neck Park, Nassau, New York, United States",/species/snoegr/US-NY
-Great Egret,"1021–1025 CR-27A, Ancram US-NY 42.07987, -73.60599, Columbia, New York, United States",/species/greegr/US-NY
 Great Egret,"1021–1025 CR-27A, Ancram US-NY 42.07987, -73.60599, Columbia, New York, United States",/species/greegr/US-NY
 Great Egret,"Beaver Island SP, Erie, New York, United States",/species/greegr/US-NY
 Great Egret,"East Rd, Seneca, New York, United States",/species/greegr/US-NY
@@ -455,24 +463,24 @@ Great Egret (American),"Montezuma NWR--Visitor Center area, Seneca, New York, Un
 Great Egret,"Pelham Bay Park, Bronx, New York, United States",/species/greegr/US-NY
 Great Egret,"Pelham Bay Park--Turtle Cove, Bronx, New York, United States",/species/greegr/US-NY
 Great Egret,"Tier Street, City Island, Bronx, New York, United States",/species/greegr/US-NY
+Great Egret,"Tier Street, City Island, Bronx, New York, United States",/species/greegr/US-NY
 Great Egret,"Tifft Nature Preserve, Erie, New York, United States",/species/greegr/US-NY
 Great Egret,"Tifft Nature Preserve, Erie, New York, United States",/species/greegr/US-NY
 Great Egret,"Tifft Nature Preserve, Erie, New York, United States",/species/greegr/US-NY
 Great Egret,"Tifft Nature Preserve, Erie, New York, United States",/species/greegr/US-NY
 Great Egret,"Tifft Nature Preserve, Erie, New York, United States",/species/greegr/US-NY
 Great Egret,"Tifft Nature Preserve, Erie, New York, United States",/species/greegr/US-NY
+Black Vulture,"286 CR-86, Endicott US-NY 42.15929, -76.09843, Broome, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Christopher Morley County Park, Nassau, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Christopher Morley County Park, Nassau, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Creedmore State Hospital, Queens, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Creedmore State Hospital, Queens, New York, United States",/species/blkvul/US-NY
-Black Vulture,"Eastport Lake (aka Seatuck Creek), Suffolk, New York, United States",/species/blkvul/US-NY
-Black Vulture,"Eastport Lake (aka Seatuck Creek), Suffolk, New York, United States",/species/blkvul/US-NY
-Black Vulture,"Eastport Lake (aka Seatuck Creek), Suffolk, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Inwood Hill Park, New York, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Muttontown Preserve, Nassau, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Muttontown Preserve, Nassau, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Muttontown Preserve, Nassau, New York, United States",/species/blkvul/US-NY
 Black Vulture,"Muttontown Preserve, Nassau, New York, United States",/species/blkvul/US-NY
+Turkey Vulture,"Brooklyn Botanic Garden, Kings, New York, United States",/species/turvul/US-NY
 Turkey Vulture,"Brooklyn Botanic Garden, Kings, New York, United States",/species/turvul/US-NY
 Turkey Vulture,"Brooklyn Botanic Garden, Kings, New York, United States",/species/turvul/US-NY
 Turkey Vulture,"Brooklyn Botanic Garden, Kings, New York, United States",/species/turvul/US-NY
@@ -491,7 +499,6 @@ Osprey,"Bergen Beach, Kings, New York, United States",/species/osprey/US-NY
 Osprey,"Bergen Beach, Kings, New York, United States",/species/osprey/US-NY
 Osprey,"Bergen Beach, Kings, New York, United States",/species/osprey/US-NY
 Osprey,"Bergen Beach, Kings, New York, United States",/species/osprey/US-NY
-Osprey,"Bush Terminal Piers Park, Kings, New York, United States",/species/osprey/US-NY
 Osprey,"White Pond MUA, Putnam, New York, United States",/species/osprey/US-NY
 Golden Eagle,"10501–10615 Recktenwald Rd, Dansville US-NY 42.51925, -77.63515, Steuben, New York, United States",/species/goleag/US-NY
 Golden Eagle,"Anson Road, Endicott, Broome, New York, United States",/species/goleag/US-NY
@@ -502,24 +509,23 @@ Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/b
 Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/baleag/US-NY
-Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/baleag/US-NY
-Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/baleag/US-NY
-Bald Eagle,"Bush Terminal Piers Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Green-Wood Cemetery, Brooklyn, Kings, New York, United States",/species/baleag/US-NY
+Bald Eagle,"Green-Wood Cemetery, Brooklyn, Kings, New York, United States",/species/baleag/US-NY
+Bald Eagle,"Prospect Park, Kings, New York, United States",/species/baleag/US-NY
+Bald Eagle,"Prospect Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Prospect Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Prospect Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Prospect Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Prospect Park, Kings, New York, United States",/species/baleag/US-NY
 Bald Eagle,"Prospect Park--Prospect Lake, Kings, New York, United States",/species/baleag/US-NY
 Red-shouldered Hawk,"Bayview Ave, Saddle Rock US-NY 40.79454, -73.74525, Nassau, New York, United States",/species/reshaw/US-NY
-Red-shouldered Hawk,"Central Park--Evodia Field, New York, New York, United States",/species/reshaw/US-NY
-Red-shouldered Hawk,"Central Park--The Ramble, New York, New York, United States",/species/reshaw/US-NY
 Red-shouldered Hawk,"Central Park--The Ramble, New York, New York, United States",/species/reshaw/US-NY
 Red-shouldered Hawk,"Central Park--The Ramble, New York, New York, United States",/species/reshaw/US-NY
 Red-tailed Hawk (Northern),"Pelham Bay Park, Bronx, New York, United States",/species/rethaw/US-NY
 Rough-legged Hawk,"4000–4198 Little Rd, Avon US-NY 42.88448, -77.81079, Livingston, New York, United States",/species/rolhaw/US-NY
 Rough-legged Hawk,"Gilgo state boat channel, Suffolk, New York, United States",/species/rolhaw/US-NY
 Snowy Owl,"Montezuma NWR--Visitor Center area, Seneca, New York, United States",/species/snoowl1/US-NY
+Barred Owl,"Central Park, New York, New York, United States",/species/brdowl/US-NY
 Barred Owl,"Central Park, New York, New York, United States",/species/brdowl/US-NY
 Barred Owl,"Central Park, New York, New York, United States",/species/brdowl/US-NY
 Barred Owl,"Central Park, New York, New York, United States",/species/brdowl/US-NY
@@ -543,7 +549,6 @@ Short-eared Owl,"Red Barn on Jug Point Rd, Oneida, New York, United States",/spe
 Short-eared Owl,"Red Barn on Jug Point Rd, Oneida, New York, United States",/species/sheowl/US-NY
 Short-eared Owl,"Whallons Bay Rd.-Clark Rd.-Cross Rd. Grasslands, Essex, New York, United States",/species/sheowl/US-NY
 Short-eared Owl,"Wintertons Field, Oneida, New York, United States",/species/sheowl/US-NY
-Northern Saw-whet Owl,"CBC Nocturnal, Dutchess, New York, United States",/species/nswowl/US-NY
 Yellow-bellied Sapsucker,"Rogers Environmental Center, Chenango, New York, United States",/species/yebsap/US-NY
 Red-headed Woodpecker,"213 Jenkins Rd, Lowman US-NY 42.06822, -76.73968, Chemung, New York, United States",/species/rehwoo/US-NY
 Red-headed Woodpecker,"Corlears Hook Park, New York, New York, United States",/species/rehwoo/US-NY
@@ -557,17 +562,19 @@ Red-headed Woodpecker,"Corlears Hook Park, New York, New York, United States",/s
 Red-headed Woodpecker,"Corlears Hook Park, New York, New York, United States",/species/rehwoo/US-NY
 Red-headed Woodpecker,"Corlears Hook Park, New York, New York, United States",/species/rehwoo/US-NY
 Red-headed Woodpecker,"Corlears Hook Park, New York, New York, United States",/species/rehwoo/US-NY
+Red-headed Woodpecker,"Coxsackie Creek Grassland Preserve, Greene, New York, United States",/species/rehwoo/US-NY
+Red-headed Woodpecker,"Marshlands Conservancy, Westchester, New York, United States",/species/rehwoo/US-NY
 Pileated Woodpecker,"Pelham Bay Park--Hunter Island, Bronx, New York, United States",/species/pilwoo/US-NY
 Pileated Woodpecker,"Pelham Bay Park--Hunter Island, Bronx, New York, United States",/species/pilwoo/US-NY
 Pileated Woodpecker,"Pelham Bay Park--Hunter Island, Bronx, New York, United States",/species/pilwoo/US-NY
 Pileated Woodpecker,"Wave Hill, Bronx, New York, United States",/species/pilwoo/US-NY
 Monk Parakeet,"91 Grassy Point Road, Stony Point, New York, US (41.225, -73.971), Rockland, New York, United States",/species/monpar/US-NY
-Monk Parakeet,"Home, Rockland, New York, United States",/species/monpar/US-NY
 Eastern Phoebe,"147 Hile School Rd feeders, Tompkins, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"1525–1531 Lick St, Moravia US-NY (42,6903,-76,3472), Cayuga, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"Champlain Canal Lock 2 (Saratoga Co.), Saratoga, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"Deep Hollow Ranch, Suffolk, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"Hile School Rd. W of Ed Hill Rd., Tompkins, New York, United States",/species/easpho/US-NY
+Eastern Phoebe,"Hile School Rd. wetland, Dryden, Tompkins, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"Hile School Rd. wetland, Dryden, Tompkins, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"Old Westbury Gardens, Nassau, New York, United States",/species/easpho/US-NY
 Eastern Phoebe,"Rockaway Beach--Arverne (Beach 56th-73rd St.), Queens, New York, United States",/species/easpho/US-NY
@@ -589,8 +596,7 @@ Ash-throated Flycatcher,"Bush Terminal Piers Park, Kings, New York, United State
 Ash-throated Flycatcher,"Bush Terminal Piers Park, Kings, New York, United States",/species/astfly/US-NY
 Ash-throated Flycatcher,"Bush Terminal Piers Park, Kings, New York, United States",/species/astfly/US-NY
 Ash-throated Flycatcher,"Bush Terminal Piers Park, Kings, New York, United States",/species/astfly/US-NY
-Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
-Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
+Ash-throated Flycatcher,"Bush Terminal Piers Park, Kings, New York, United States",/species/astfly/US-NY
 Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
 Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
 Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
@@ -602,19 +608,20 @@ Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weski
 Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
 Western Kingbird,"Hawleys Lake, Suffolk, New York, United States",/species/weskin/US-NY
 Western Kingbird,"Private location, Mattituck, Suffolk, New York, United States",/species/weskin/US-NY
-Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
-Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
+Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 Fork-tailed Flycatcher,"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
@@ -624,6 +631,9 @@ Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, Un
 Fork-tailed Flycatcher (savana),"Mt. Loretto Unique Area, Richmond, New York, United States",/species/fotfly/US-NY
 White-eyed Vireo,"Stone Barns Center for Food and Agriculture, Westchester, New York, United States",/species/whevir/US-NY
 Blue-headed Vireo,"Freshkills Park (restricted access), Richmond, New York, United States",/species/buhvir/US-NY
+Northern Shrike,"1–99 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",/species/norshr4/US-NY
+Northern Shrike,"1–99 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",/species/norshr4/US-NY
+Northern Shrike,"1–99 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",/species/norshr4/US-NY
 Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
 Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
 Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
@@ -635,13 +645,10 @@ Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New Yo
 Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
 Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
 Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
-Northern Shrike,"Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",/species/norshr4/US-NY
-Northern Shrike,"Washington County Grasslands SF Area trail, Washington, New York, United States",/species/norshr4/US-NY
 Horned Lark,"12352 Dredge Road, South Dayton, New York, US (42.337, -79.022) RLHA Spot, Cattaraugus, New York, United States",/species/horlar/US-NY
 Horned Lark,"Cross Road, South Dayton, New York, US (42.33, -79.036) LALO Spot, Cattaraugus, New York, United States",/species/horlar/US-NY
 Tree Swallow,"Breezy Point  tip, Queens, New York, United States",/species/treswa/US-NY
 Tree Swallow,"Breezy Point  tip, Queens, New York, United States",/species/treswa/US-NY
-Tree Swallow,"Breezy Point Tip, Queens, New York, United States",/species/treswa/US-NY
 Tree Swallow,"Breezy Point Tip, Queens, New York, United States",/species/treswa/US-NY
 Tree Swallow,"Breezy Point Tip, Queens, New York, United States",/species/treswa/US-NY
 Tree Swallow,"Breezy Point Tip, Queens, New York, United States",/species/treswa/US-NY
@@ -654,6 +661,7 @@ Ruby-crowned Kinglet,"Andrew R. Fuller Recreational Park & Grout Brook fishing a
 Ruby-crowned Kinglet,"Chenango Valley SP, Broome, New York, United States",/species/ruckin/US-NY
 Ruby-crowned Kinglet,"Durand-Eastman Park--Sherry Pond, Monroe, New York, United States",/species/ruckin/US-NY
 Ruby-crowned Kinglet,"Durand-Eastman Park--Sherry Pond, Monroe, New York, United States",/species/ruckin/US-NY
+Ruby-crowned Kinglet,"High Acres Nature Area, Monroe, New York, United States",/species/ruckin/US-NY
 Ruby-crowned Kinglet,"Highland Park, Rochester, Monroe, New York, United States",/species/ruckin/US-NY
 Ruby-crowned Kinglet,"Murphys Pits (restricted access), Broome, New York, United States",/species/ruckin/US-NY
 Ruby-crowned Kinglet,"Oak Orchard WMA, Genesee, New York, United States",/species/ruckin/US-NY
@@ -666,13 +674,11 @@ Blue-gray Gnatcatcher,"Niagara Falls SP--Three Sisters Islands, Niagara, New Yor
 Blue-gray Gnatcatcher,"West Shore Trail from Orange parking to the Amphitheater, Onondaga, New York, United States",/species/buggna/US-NY
 Northern House Wren,"Fowler Rd, Millbrook, NY, Dutchess, New York, United States",/species/houwre/US-NY
 Northern House Wren,"Fowler Rd, Millbrook, NY, Dutchess, New York, United States",/species/houwre/US-NY
-Northern House Wren,"Fowler Road, Millbrook, Dutchess, New York, United States",/species/houwre/US-NY
 Northern House Wren,"Hunterbrook Gate Houses/Aqueducts (Both Ends)+ Bike Path, Westchester, New York, United States",/species/houwre/US-NY
 Eastern Marsh Wren,"Breezy Point Tip, Queens, New York, United States",/species/eamwre1/US-NY
 Eastern Marsh Wren,"Breezy Point Tip, Queens, New York, United States",/species/eamwre1/US-NY
 Eastern Marsh Wren,"Breezy Point Tip, Queens, New York, United States",/species/eamwre1/US-NY
 Eastern Marsh Wren,"Breezy Point Tip, Queens, New York, United States",/species/eamwre1/US-NY
-Eastern Marsh Wren,"Fort Drum: Matoon Marsh (restricted access), Jefferson, New York, United States",/species/eamwre1/US-NY
 Gray Catbird,"2 John Paul II, Oswego, New York, US (43.44, -76.523), Oswego, New York, United States",/species/grycat/US-NY
 Gray Catbird,"Onondaga Lake Park--East Shore Trail to Mile 0., Onondaga, New York, United States",/species/grycat/US-NY
 Brown Thrasher,"Kissena Corridor Park--East, Queens, New York, United States",/species/brnthr/US-NY
@@ -689,7 +695,8 @@ Bohemian Waxwing,"Webster Park--Campground area, Monroe, New York, United States
 Bohemian Waxwing,"Webster Park--Campground area, Monroe, New York, United States",/species/bohwax/US-NY
 Bohemian Waxwing,"Webster Park--Campground area, Monroe, New York, United States",/species/bohwax/US-NY
 Bohemian Waxwing,"Webster Park--Campground area, Monroe, New York, United States",/species/bohwax/US-NY
-Bohemian Waxwing,"Webster Park--Campground area, Monroe, New York, United States",/species/bohwax/US-NY
+Bohemian Waxwing,"Whiting Rd. Nature Preserve, Monroe, New York, United States",/species/bohwax/US-NY
+Bohemian Waxwing,"Whiting Rd. Nature Preserve, Monroe, New York, United States",/species/bohwax/US-NY
 Bohemian Waxwing,"Whiting Rd. Nature Preserve, Monroe, New York, United States",/species/bohwax/US-NY
 American Pipit,"Cross Road, South Dayton, New York, US (42.33, -79.036) LALO Spot, Cattaraugus, New York, United States",/species/amepip/US-NY
 Evening Grosbeak (Eastern or type 3),"8315 Pennystreet Rd, Rome US-NY 43.26258, -75.43034, Oneida, New York, United States",/species/evegro/US-NY
@@ -698,14 +705,11 @@ Red Crossbill,"Cary Institute of Ecosystem Studies--Lowlands, Dutchess, New York
 Red Crossbill,"Chenango Lake, Chenango, New York, United States",/species/redcro/US-NY
 Red Crossbill,"Moss Lake, Herkimer, New York, United States",/species/redcro/US-NY
 Red Crossbill,"North St., Old Forge, Herkimer, New York, United States",/species/redcro/US-NY
-Red Crossbill,"The Adirondack Park, Eagle Bay US-NY 43.75143, -74.81445, Herkimer, New York, United States",/species/redcro/US-NY
 Red Crossbill,"Thompson Pond Preserve, Dutchess, New York, United States",/species/redcro/US-NY
 White-winged Crossbill,"North St., Old Forge, Herkimer, New York, United States",/species/whwcro/US-NY
 Lapland Longspur,"12352 Dredge Road, South Dayton, New York, US (42.337, -79.022) RLHA Spot, Cattaraugus, New York, United States",/species/laplon/US-NY
 Lapland Longspur,"Cross Road, South Dayton, New York, US (42.33, -79.036) LALO Spot, Cattaraugus, New York, United States",/species/laplon/US-NY
-Chipping Sparrow,"5 Loaves Farm, Erie, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Croton Point Park, Westchester, New York, United States",/species/chispa/US-NY
-Chipping Sparrow,"Dryden Lake, Tompkins, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Dryden Lake, Tompkins, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Dryden Lake, Tompkins, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Fazenda Krazenda, Tompkins, New York, United States",/species/chispa/US-NY
@@ -713,12 +717,16 @@ Chipping Sparrow,"Grand Island Welcome Center, Erie, New York, United States",/s
 Chipping Sparrow,"Inness Golf Course, Ulster, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Inness Golf Course, Ulster, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Inness Golf Course, Ulster, New York, United States",/species/chispa/US-NY
+Chipping Sparrow,"Lenoir Preserve, Westchester, New York, United States",/species/chispa/US-NY
+Chipping Sparrow,"Lincoln St., Village of Canton, St. Lawrence, New York, United States",/species/chispa/US-NY
 Chipping Sparrow,"Oneida Lake--Lakeshore, Oneida, New York, United States",/species/chispa/US-NY
 Clay-colored Sparrow,"Hallock SP Preserve, Suffolk, New York, United States",/species/clcspa/US-NY
+Field Sparrow,"Yard Area 12534 Hemlock Ridge Road Medina NY, Orleans, New York, United States",/species/fiespa/US-NY
 Lark Sparrow,"Captree SP, Suffolk, New York, United States",/species/larspa/US-NY
 Lark Sparrow,"Captree SP, Suffolk, New York, United States",/species/larspa/US-NY
 Lark Sparrow,"Cox Ln, Cutchogue, Suffolk, New York, United States",/species/larspa/US-NY
-Fox Sparrow,"Mendon Ponds Park--Bird Song Trail, Monroe, New York, United States",/species/foxspa/US-NY
+White-crowned Sparrow,"6971 Reservoir Rd, Clinton US-NY 43.04075, -75.42551, Oneida, New York, United States",/species/whcspa/US-NY
+White-crowned Sparrow,"6971 Reservoir Rd, Clinton US-NY 43.04075, -75.42551, Oneida, New York, United States",/species/whcspa/US-NY
 White-crowned Sparrow,"6971 Reservoir Rd, Clinton US-NY 43.04075, -75.42551, Oneida, New York, United States",/species/whcspa/US-NY
 White-crowned Sparrow,"6971 Reservoir Rd, Clinton US-NY 43.04075, -75.42551, Oneida, New York, United States",/species/whcspa/US-NY
 White-crowned Sparrow,"6971 Reservoir Rd, Clinton US-NY 43.04075, -75.42551, Oneida, New York, United States",/species/whcspa/US-NY
@@ -731,14 +739,9 @@ White-crowned Sparrow,"Queens County Farm Museum, Queens, New York, United State
 White-crowned Sparrow,"Queens County Farm Museum, Queens, New York, United States",/species/whcspa/US-NY
 White-crowned Sparrow,"Westgate Drive 43.0941483, -75.1286267, Herkimer, New York, United States",/species/whcspa/US-NY
 White-crowned Sparrow,"Westgate Drive 43.0941483, -75.1286267, Herkimer, New York, United States",/species/whcspa/US-NY
+Vesper Sparrow,"1082 Mahaney Rd N, Genoa US-NY 42.67006, -76.59707, Cayuga, New York, United States",/species/vesspa/US-NY
 Seaside Sparrow (Atlantic),"Dune Rd., Ponquogue Beach to Tiana Beach, Suffolk, New York, United States",/species/seaspa/US-NY
 Seaside Sparrow (Atlantic),"Dune Rd., Ponquogue Beach to Tiana Beach, Suffolk, New York, United States",/species/seaspa/US-NY
-Seaside Sparrow,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/seaspa/US-NY
-Seaside Sparrow,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/seaspa/US-NY
-Nelson's Sparrow,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/nstspa/US-NY
-Nelson's Sparrow,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/nstspa/US-NY
-Saltmarsh Sparrow,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/sstspa/US-NY
-Saltmarsh Sparrow,"Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",/species/sstspa/US-NY
 Savannah Sparrow,"Sherman Creek Park and Swindler Cove, New York, New York, United States",/species/savspa/US-NY
 Lincoln's Sparrow,"Mariners Marsh Park, Richmond, New York, United States",/species/linspa/US-NY
 Lincoln's Sparrow,"Mariners Marsh Park, Richmond, New York, United States",/species/linspa/US-NY
@@ -746,6 +749,8 @@ Swamp Sparrow,"Andrew R. Fuller Recreational Park & Grout Brook fishing access, 
 Swamp Sparrow,"Andrew R. Fuller Recreational Park & Grout Brook fishing access, Cortland, New York, United States",/species/swaspa/US-NY
 Yellow-breasted Chat,"Breezy Point Tip, Queens, New York, United States",/species/yebcha/US-NY
 Yellow-breasted Chat,"Breezy Point Tip, Queens, New York, United States",/species/yebcha/US-NY
+Yellow-breasted Chat,"Montauk--West Lake Area, Suffolk, New York, United States",/species/yebcha/US-NY
+Yellow-breasted Chat,"Montauk--West Lake Area, Suffolk, New York, United States",/species/yebcha/US-NY
 Yellow-breasted Chat,"Quail Hill, Suffolk, New York, United States",/species/yebcha/US-NY
 Yellow-headed Blackbird,"Sagg Bridge, Suffolk, New York, United States",/species/yehbla/US-NY
 Eastern Meadowlark,"Edgemere Landfill (restricted access), Queens, New York, United States",/species/easmea/US-NY
@@ -767,6 +772,8 @@ Bullock's Oriole,"Morningside Park, Manhattan, New York, New York, United States
 Bullock's Oriole,"Morningside Park, Manhattan, New York, New York, United States",/species/bulori/US-NY
 Bullock's Oriole,"Morningside Park, Manhattan, New York, New York, United States",/species/bulori/US-NY
 Bullock's Oriole,"Morningside Park, Manhattan, New York, New York, United States",/species/bulori/US-NY
+Bullock's Oriole,"Morningside Park, New York US-NY 40.80371, -73.95872, New York, New York, United States",/species/bulori/US-NY
+Baltimore Oriole,"102 Vanderbilt St, New York US-NY 40.65141, -73.98092, Kings, New York, United States",/species/balori/US-NY
 Baltimore Oriole,"Arverne East Nature Preserve, Queens, New York, United States",/species/balori/US-NY
 Baltimore Oriole,"Hudson River Park--Gansevoort Peninsula, New York, New York, United States",/species/balori/US-NY
 Baltimore Oriole,"Morningside Park, Manhattan, New York, New York, United States",/species/balori/US-NY
@@ -780,14 +787,9 @@ Baltimore Oriole,"Morningside/Carl Schurz statue, New York, New York, United Sta
 Baltimore Oriole,"Quogue Village Wetlands Preserve--Boardwalk, Suffolk, New York, United States",/species/balori/US-NY
 Baltimore Oriole,"Quogue Village Wetlands Preserve--Boardwalk, Suffolk, New York, United States",/species/balori/US-NY
 Rusty Blackbird,"Erie Canal Towpath Community Connector Trail, Clifton Park US-NY 42.79242, -73.79565, Saratoga, New York, United States",/species/rusbla/US-NY
-Rusty Blackbird,"Karl Curtis home, Onondaga, New York, United States",/species/rusbla/US-NY
 Rusty Blackbird,"Old Erie Canal SHP--Fayetteville Widewaters, Onondaga, New York, United States",/species/rusbla/US-NY
-Common Grackle,"Montezuma (NMWMA)--Deep Muck and Mitigation Marsh, Wayne, New York, United States",/species/comgra/US-NY
-Ovenbird,"Gramercy Park (private park), New York, New York, United States",/species/ovenbi1/US-NY
 Louisiana Waterthrush,"Flushing Meadows Corona Park, Queens, New York, United States",/species/louwat/US-NY
 Louisiana Waterthrush,"Flushing Meadows Corona Park, Queens, New York, United States",/species/louwat/US-NY
-Louisiana Waterthrush,"Flushing Meadows Corona Park--Queens Zoo, Queens, New York, United States",/species/louwat/US-NY
-Louisiana Waterthrush,"Flushing Meadows Corona Park--Queens Zoo, Queens, New York, United States",/species/louwat/US-NY
 Louisiana Waterthrush,"Flushing Meadows Corona Park--Queens Zoo, Queens, New York, United States",/species/louwat/US-NY
 Louisiana Waterthrush,"Flushing Meadows Corona Park--Queens Zoo, Queens, New York, United States",/species/louwat/US-NY
 Black-and-white Warbler,"610 W Montauk Hwy, West Babylon US-NY (40.6865,-73.3420), Suffolk, New York, United States",/species/bawwar/US-NY
@@ -798,7 +800,6 @@ Black-and-white Warbler,"Canarsie Beach Park, Kings, New York, United States",/s
 Black-and-white Warbler,"Central Park--SW from 65th St. transv.-Center Dr., New York, New York, United States",/species/bawwar/US-NY
 Black-and-white Warbler,"Flushing Meadows Corona Park, Queens, New York, United States",/species/bawwar/US-NY
 Black-and-white Warbler,"Flushing Meadows Corona Park, Queens, New York, United States",/species/bawwar/US-NY
-Black-and-white Warbler,"Flushing Meadows Corona Park--Willow Lake, Queens, New York, United States",/species/bawwar/US-NY
 Black-and-white Warbler,"Flushing Meadows Corona Park--Willow Lake, Queens, New York, United States",/species/bawwar/US-NY
 Black-and-white Warbler,"Henry Hudson Park, Spuyten Duyvil, Bronx, New York, United States",/species/bawwar/US-NY
 Black-and-white Warbler,"Isham Park, New York, New York, United States",/species/bawwar/US-NY
@@ -815,6 +816,7 @@ Tennessee Warbler,"East Village CBC, New York, New York, United States",/species
 Tennessee Warbler,"Henry Hudson Park, Spuyten Duyvil, Bronx, New York, United States",/species/tenwar/US-NY
 Orange-crowned Warbler,"100 Manhattanville Rd Harrison NY, Westchester, New York, United States",/species/orcwar/US-NY
 Orange-crowned Warbler (Gray-headed),"Bay Ridge - 86th Street, Kings, New York, United States",/species/orcwar/US-NY
+Orange-crowned Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/orcwar/US-NY
 Orange-crowned Warbler (Gray-headed),"Bush Terminal Piers Park, Kings, New York, United States",/species/orcwar/US-NY
 Orange-crowned Warbler,"Bush Terminal Piers Park, Kings, New York, United States",/species/orcwar/US-NY
 Orange-crowned Warbler,"Bush Terminal Piers Park, Kings, New York, United States",/species/orcwar/US-NY
@@ -846,9 +848,11 @@ Nashville Warbler,"Dubos Point, Queens, New York, United States",/species/naswar
 Nashville Warbler,"Flushing Meadows Corona Park, Queens, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Flushing Meadows Corona Park, Queens, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Hendrix Creek, Kings, New York, United States",/species/naswar/US-NY
+Nashville Warbler,"Hendrix Creek, Kings, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Henry Hudson Park, Spuyten Duyvil, Bronx, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Henry Hudson Park, Spuyten Duyvil, Bronx, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Kissena Corridor Park--East, Queens, New York, United States",/species/naswar/US-NY
+Nashville Warbler,"Powells Cove Park, Queens, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Powells Cove Park, Queens, New York, United States",/species/naswar/US-NY
 Nashville Warbler,"Prospect Park, Kings, New York, United States",/species/naswar/US-NY
 MacGillivray's Warbler,"Floyd Bennett Field, Kings, New York, United States",/species/macwar/US-NY
@@ -885,7 +889,6 @@ American Redstart,"Croton Point Park, Westchester, New York, United States",/spe
 Cape May Warbler,"192 Main Street, Oneonta, New York, US (42.454, -75.062), Otsego, New York, United States",/species/camwar/US-NY
 Northern Parula,"East Village CBC, New York, New York, United States",/species/norpar/US-NY
 Northern Parula,"East Village CBC, New York, New York, United States",/species/norpar/US-NY
-Magnolia Warbler,"Connetquot River SP, Suffolk, New York, United States",/species/magwar/US-NY
 Magnolia Warbler,"Connetquot River State Park Preserve, Islip Terrace US-NY 40.75828, -73.15267, Suffolk, New York, United States",/species/magwar/US-NY
 Northern Yellow Warbler,"115-19 14th Ave, New York US-NY 40.78586, -73.85151, Queens, New York, United States",/species/yelwar1/US-NY
 Northern Yellow Warbler,"115-19 14th Ave, New York US-NY 40.78586, -73.85151, Queens, New York, United States",/species/yelwar1/US-NY
@@ -901,14 +904,12 @@ Black-throated Blue Warbler,"Morningside Park, Manhattan, New York, New York, Un
 Black-throated Blue Warbler,"Morningside Park, Manhattan, New York, New York, United States",/species/btbwar/US-NY
 Black-throated Blue Warbler,"Morningside Park, Manhattan, New York, New York, United States",/species/btbwar/US-NY
 Black-throated Blue Warbler,"Morningside Park, Manhattan, New York, New York, United States",/species/btbwar/US-NY
+Black-throated Blue Warbler,"Morningside Park, Manhattan, New York, New York, United States",/species/btbwar/US-NY
 Black-throated Blue Warbler,"Morningside Park, New York US-NY 40.80371, -73.95872, New York, New York, United States",/species/btbwar/US-NY
 Black-throated Blue Warbler,"Morningside/Carl Schurz statue, New York, New York, United States",/species/btbwar/US-NY
 Palm Warbler (Yellow),"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
 Palm Warbler (Western),"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
 Palm Warbler,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
-Palm Warbler,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
-Palm Warbler (Western),"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
-Palm Warbler (Yellow),"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
 Palm Warbler,"Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",/species/palwar/US-NY
 Palm Warbler (Western),"Governors Island (N.Y. County), New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Yellow),"Mariners Marsh Park, Richmond, New York, United States",/species/palwar/US-NY
@@ -922,12 +923,12 @@ Palm Warbler,"Owls Head Park, Kings, New York, United States",/species/palwar/US
 Palm Warbler,"Owls Head Park, Kings, New York, United States",/species/palwar/US-NY
 Palm Warbler,"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler,"Randalls Island, New York, New York, United States",/species/palwar/US-NY
-Palm Warbler (Western),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Yellow),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Yellow),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Western),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Western),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Yellow),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
+Palm Warbler (Western),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Western),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Yellow),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
 Palm Warbler (Western),"Randalls Island, New York, New York, United States",/species/palwar/US-NY
@@ -937,6 +938,7 @@ Pine Warbler,"58 Glenridge Lane, Rochester NY, Monroe, New York, United States",
 Pine Warbler,"58 Glenridge Lane, Rochester NY, Monroe, New York, United States",/species/pinwar/US-NY
 Pine Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/pinwar/US-NY
 Pine Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/pinwar/US-NY
+Pine Warbler,"Carl Schurz Park, New York, New York, United States",/species/pinwar/US-NY
 Pine Warbler,"Carl Schurz Park, New York, New York, United States",/species/pinwar/US-NY
 Pine Warbler,"Carl Schurz Park, New York, New York, United States",/species/pinwar/US-NY
 Pine Warbler,"Carl Schurz Park, New York, New York, United States",/species/pinwar/US-NY
@@ -971,8 +973,6 @@ Black-throated Green Warbler,"Union Square Park, New York, New York, United Stat
 Black-throated Green Warbler,"Union Square Park, New York, New York, United States",/species/btnwar/US-NY
 Black-throated Green Warbler,"Union Square Park, New York, New York, United States",/species/btnwar/US-NY
 Black-throated Green Warbler,"Union Square Park, New York, New York, United States",/species/btnwar/US-NY
-Black-throated Green Warbler,"Union Square Park, New York, New York, United States",/species/btnwar/US-NY
-Black-throated Green Warbler,"Union Square Park, New York, New York, United States",/species/btnwar/US-NY
 Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/wlswar/US-NY
 Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/wlswar/US-NY
 Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/wlswar/US-NY
@@ -983,6 +983,7 @@ Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/spec
 Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/wlswar/US-NY
 Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/wlswar/US-NY
 Wilson's Warbler,"Brooklyn Botanic Garden, Kings, New York, United States",/species/wlswar/US-NY
+Wilson's Warbler,"Leatherstocking Trail, Westchester, New York, United States",/species/wlswar/US-NY
 Wilson's Warbler,"Leatherstocking Trail, Westchester, New York, United States",/species/wlswar/US-NY
 Wilson's Warbler,"Leatherstocking Trail, Westchester, New York, United States",/species/wlswar/US-NY
 Summer Tanager,"Brooklyn Bridge Park, Kings, New York, United States",/species/sumtan/US-NY
@@ -991,7 +992,6 @@ Summer Tanager,"Brooklyn Bridge Park, Kings, New York, United States",/species/s
 Summer Tanager,"Brooklyn Bridge Park, Kings, New York, United States",/species/sumtan/US-NY
 Summer Tanager,"Brooklyn Bridge Park, Kings, New York, United States",/species/sumtan/US-NY
 Western Tanager,"Manhasset - Private: No Access, Nassau, New York, United States",/species/westan/US-NY
-Western Tanager,"South Fork Natural History Museum, Suffolk, New York, United States",/species/westan/US-NY
 Western Tanager,"The Adirondack Preserve, Westport US-NY (44.1678,-73.4235), Essex, New York, United States",/species/westan/US-NY
 Western Tanager,"The Adirondack Preserve, Westport US-NY (44.1678,-73.4235), Essex, New York, United States",/species/westan/US-NY
 Dickcissel,"Green Acres Farm, Columbia, New York, United States",/species/dickci/US-NY
